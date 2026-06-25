@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AdaFisher
 
 **Fisher Information-based Adaptive Optimizers for PyTorch**
@@ -140,3 +141,12 @@ python tests/test_equivalence.py
 ## License
 
 MIT License — see [LICENSE](LICENSE)
+=======
+# Kronecker–Outer Equivalence
+
+An optimized implementation of **Kronecker–Outer Equivalence** for accelerating **second-order deep learning optimization** by replacing redundant **Kronecker product operations** with mathematically equivalent **outer product computations**.
+
+## Overview
+
+This repository implements an optimized version of the **AdaFisher/AdaFisherW optimizer** using the **Fisher Information Matrix (FIM)** approximation. The proposed **Kronecker–Outer Equivalence** reformulates the conventional Kronecker-based FIM block computation:
+>>>>>>> 9bb71c66976ada8f510327c96e1625280d210951
