@@ -142,9 +142,9 @@ python tests/test_equivalence.py
 
 MIT License — see [LICENSE](LICENSE)
 =======
-# Kronecker–Outer Equivalence
+# KOFIM: Kronecker-Outer Equivalence for Fisher Information Matrix Optimization and Redundancy Elimination
 
-An optimized implementation of **Kronecker–Outer Equivalence** for accelerating **second-order deep learning optimization** by replacing redundant **Kronecker product operations** with mathematically equivalent **outer product computations**.
+An optimized implementation of **KOFIM: Kronecker-Outer Equivalence for Fisher Information Matrix Optimization and Redundancy Elimination** for accelerating **second-order deep learning optimization** by replacing redundant **Kronecker product operations** with mathematically equivalent **outer product computations**.
 
 ## Overview
 
