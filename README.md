@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 # AdaFisher
 
+**KOFIM**
 **Fisher Information-based Adaptive Optimizers for PyTorch**
 
 AdaFisher and AdaFisherW are second-order optimizers that leverage the **diagonal Fisher Information Matrix (FIM)** to adaptively scale gradient updates, enabling faster convergence and improved generalization on deep learning tasks.
